@@ -1,5 +1,5 @@
 import Popup from 'reactjs-popup'
-import {withRouter,Link} from 'react-router-dom'
+import {withRouter, Link} from 'react-router-dom'
 import {GiHamburgerMenu} from 'react-icons/gi'
 import {IoMdClose} from 'react-icons/io'
 import {AiFillHome} from 'react-icons/ai'
@@ -26,7 +26,7 @@ const Header = () => (
             type="button"
             data-testid="hamburgerIconButton"
           >
-            <GiHamburgerMenu size="30" />
+            <GiHamburgerMenu size="30" color="#616e7c" />
           </button>
         }
         className="popup-content"
@@ -45,13 +45,13 @@ const Header = () => (
             <ul className="nav-links-list">
               <li className="nav-link-item">
                 <Link className="nav-link" to="/" onClick={() => close()}>
-                  <AiFillHome size="36" />
+                  <AiFillHome size="36" color="#616e7c" />
                   <p className="nav-link-content">Home</p>
                 </Link>
               </li>
               <li className="nav-link-item">
                 <Link className="nav-link" to="/about" onClick={() => close()}>
-                  <BsInfoCircleFill size="32" />
+                  <BsInfoCircleFill size="32" color="#616e7c" />
                   <p className="nav-link-content">About</p>
                 </Link>
               </li>
